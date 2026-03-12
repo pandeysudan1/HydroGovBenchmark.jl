@@ -1,0 +1,22 @@
+model,family,eig_index,re,im,damping_ratio,nat_freq_rad_s,stable
+M1,IEEE dashpot governor,1,-4.0,0.0,1.0,4.0,true
+M1,IEEE dashpot governor,2,-0.5555555555555556,0.0,1.0,0.5555555555555556,true
+M1,IEEE dashpot governor,3,-0.25,0.0,1.0,0.25,true
+M2,PI governor,1,-4.0,0.0,1.0,4.0,true
+M2,PI governor,2,-0.5555555555555556,0.0,1.0,0.5555555555555556,true
+M2,PI governor,3,0.0,0.0,NaN,0.0,false
+M3,PID electro-hydraulic governor,1,-4.0,0.0,1.0,4.0,true
+M3,PID electro-hydraulic governor,2,-2.0,0.0,1.0,2.0,true
+M3,PID electro-hydraulic governor,3,-0.5555555555555556,0.0,1.0,0.5555555555555556,true
+M3,PID electro-hydraulic governor,4,0.0,0.0,NaN,0.0,false
+M4,Transient droop compensated PID,1,-4.0,0.0,1.0,4.0,true
+M4,Transient droop compensated PID,2,-2.0,0.0,1.0,2.0,true
+M4,Transient droop compensated PID,3,-0.5555555555555556,0.0,1.0,0.5555555555555556,true
+M4,Transient droop compensated PID,4,-0.3333333333333333,0.0,1.0,0.3333333333333333,true
+M4,Transient droop compensated PID,5,0.0,0.0,NaN,0.0,false
+M5,Surge-tank extended governor,1,-4.0,0.0,1.0,4.0,true
+M5,Surge-tank extended governor,2,-2.0,0.0,1.0,2.0,true
+M5,Surge-tank extended governor,3,-1.0,0.0,1.0,1.0,true
+M5,Surge-tank extended governor,4,-0.07954545454545453,-0.3514863447294743,0.22072967836041194,0.3603749850782235,true
+M5,Surge-tank extended governor,5,-0.07954545454545453,0.3514863447294743,0.22072967836041194,0.3603749850782235,true
+M5,Surge-tank extended governor,6,0.0,0.0,NaN,0.0,false

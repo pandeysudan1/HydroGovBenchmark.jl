@@ -1,0 +1,22 @@
+name = "HydroGovBenchmark"
+uuid = "6e5b80c1-3d58-4d79-a6eb-4e2b2d8d8c31"
+authors = ["OpenAI Codex"]
+version = "0.1.0"
+
+[deps]
+CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+OrdinaryDiffEqTsit5 = "b1df2697-797e-41e3-8120-5422d3b24e4a"
+Plots = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+[compat]
+CSV = "0.10.16"
+DataFrames = "1.8.1"
+OrdinaryDiffEqTsit5 = "1"
+Plots = "1"
+SciMLBase = "2"
+julia = "1.10"

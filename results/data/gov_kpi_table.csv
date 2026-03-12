@@ -1,0 +1,6 @@
+model,family,rise_time_s,settling_time_s,overshoot_pct,iae,ise,max_re_eig,damping_ratio_dom,stable,fcr_d_compliant
+M1,IEEE dashpot governor,9.1,21.275,0.005478506012115016,1.3794939044188972,0.22880768470856516,-0.25,1.0,true,true
+M2,PI governor,45.449999999999996,58.875,0.0,10.628869216439682,2.746443182888417,0.0,1.0,true,false
+M3,PID electro-hydraulic governor,45.5,58.875,0.0,10.626650020868626,2.7446818378053592,0.0,1.0,true,false
+M4,Transient droop compensated PID,35.3,59.125,0.0,10.651346853840012,2.7594905621941246,0.0,1.0,true,false
+M5,Surge-tank extended governor,43.4,58.925,0.0,11.550478172577893,3.236863314167359,0.0,1.0,true,false

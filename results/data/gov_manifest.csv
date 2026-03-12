@@ -1,0 +1,8 @@
+artefact,full_path,produced_at
+gov_timeseries.csv,C:\Storage\Modeling\HydroGovernors\HydroGovBenchmark.jl\scripts\..\results\data\gov_timeseries.csv,2026-03-12T00:31:25.808
+gov_modal_data.csv,C:\Storage\Modeling\HydroGovernors\HydroGovBenchmark.jl\scripts\..\results\data\gov_modal_data.csv,2026-03-12T00:31:25.808
+gov_kpi_table.csv,C:\Storage\Modeling\HydroGovernors\HydroGovBenchmark.jl\scripts\..\results\data\gov_kpi_table.csv,2026-03-12T00:31:25.808
+gov_sensitivity_sweep.csv,C:\Storage\Modeling\HydroGovernors\HydroGovBenchmark.jl\scripts\..\results\data\gov_sensitivity_sweep.csv,2026-03-12T00:31:25.808
+gov_surge_sweep.csv,C:\Storage\Modeling\HydroGovernors\HydroGovBenchmark.jl\scripts\..\results\data\gov_surge_sweep.csv,2026-03-12T00:31:25.808
+gov_economics.csv,C:\Storage\Modeling\HydroGovernors\HydroGovBenchmark.jl\scripts\..\results\data\gov_economics.csv,2026-03-12T00:31:25.808
+gov_compliance.csv,C:\Storage\Modeling\HydroGovernors\HydroGovBenchmark.jl\scripts\..\results\data\gov_compliance.csv,2026-03-12T00:31:25.808
